@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "362361324599",
+    "project_id": "hidraja-dcc04",
+    "storage_bucket": "hidraja-dcc04.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:362361324599:android:b4b632dbf94eb30870abb2",
+        "android_client_info": {
+          "package_name": "br.ufba.matc89.hidraja"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDs0iGmHuMZonAo5ZH9ezkrjn2KIL7uddM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
