@@ -21,7 +21,7 @@ leve, moderado, intenso). Não substitui orientação profissional.
 ## Só usar o app (sem instalar ferramentas)
 
 É preciso um celular com **Android 7 ou mais novo** e o arquivo
-`app-release.apk`, enviado por alguém do grupo.
+`app-release.apk`, enviado por alguém do grupo ou na aba de [realeses](https://github.com/GabrielC51/hidrotrack/releases) do github.
 
 1. Receba o APK no celular e toque nele.
 2. Autorize a **instalação de fontes desconhecidas** quando o Android pedir.
